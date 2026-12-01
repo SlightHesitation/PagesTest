@@ -3,83 +3,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Under Construction</title>
-  <style>
-    :root {
-      --bg: #f7f8fa;
-      --text: #1c2430;
-      --muted: #5b6676;
-      --accent: #f5b301;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #12161c;
-        --text: #e8ecf2;
-        --muted: #9aa5b5;
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
-      height: 100%;
-      margin: 0;
-    }
-
-    body {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem 1.5rem;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-      text-align: center;
-      color: var(--text);
-      background: var(--bg);
-    }
-
-    .tape {
-      width: 100%;
-      max-width: 32rem;
-      height: 1rem;
-      margin-bottom: 2rem;
-      border-radius: 2px;
-      background: repeating-linear-gradient(
-        -45deg,
-        var(--accent) 0 1rem,
-        #1c2430 1rem 2rem
-      );
-    }
-
-    .tape:last-of-type {
-      margin: 2rem 0 0;
-    }
-
-    h1 {
-      margin: 0 0 0.75rem;
-      font-size: clamp(2rem, 7vw, 3rem);
-      line-height: 1.15;
-    }
-
-    p {
-      max-width: 30rem;
-      margin: 0;
-      color: var(--muted);
-    }
-  </style>
+  <meta name="theme-color" content="#000000">
+  <title>Mute Audio | Music Composer</title>
+  <meta name="description" content="Original music (mostly for games), by one person. Game Boy and NES music, music packs, and sound design.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mute Audio">
+  <meta property="og:title" content="Mute Audio | Music Composer">
+  <meta property="og:description" content="Original music (mostly for games), by one person. Game Boy and NES music, music packs, and sound design.">
+  <meta property="og:url" content="https://muteaudio.pro/">
+  <meta property="og:image" content="https://muteaudio.pro/images/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mute Audio: Music composer, with a pixel-art vulture logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="tape" aria-hidden="true"></div>
-  <main>
-    <h1>Under Construction</h1>
-    <p>This site is being built. Please check back soon.</p>
+  <header class="site-header">
+    <a class="site-name" href="#top">
+      <img src="images/favicon.png" alt="" width="32" height="32">
+      <span>Mute Audio</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <!-- <a href="blog.html">Blog</a> -->
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="label">Music Composer</p>
+        <h1>Need Music?</h1>
+        <p class="lead">Original music (mostly for games),<br>by one person.</p>
+        <div class="actions">
+          <a class="button" href="#work">Listen to my work</a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <img class="hero-logo" src="images/birdman.png" alt="Pixel-art portrait of a vulture, the logo for this site" width="750" height="750">
+    </section>
+
+    <section id="work">
+      <h2>Recent Work</h2>
+      <div class="carousel">
+      <button class="arrow arrow-prev" type="button" aria-label="Previous releases">
+        <svg viewBox="0 0 16 40" width="16" height="40" aria-hidden="true" focusable="false"><polyline points="11,4 3,20 11,36" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      <div class="embed-grid" role="region" aria-label="Recent releases, scrolls sideways" tabindex="0">
+
+        <div class="embed">
+          <iframe title="NES Music v3 (+ N163) by Mute Audio" width="552" height="167" frameborder="0" loading="lazy" src="https://itch.io/embed/5222492"><a href="https://mute-audio.itch.io/nes-3">NES Music v3 (+ N163) by Mute Audio</a></iframe>
+        </div>
+
+        <div class="embed">
+          <iframe title="The Sweeping Wizard by DemolissageGames" width="552" height="167" frameborder="0" loading="lazy" src="https://itch.io/embed/3832646"><a href="https://demolissagegames.itch.io/the-sweeping-wizard">The Sweeping Wizard by DemolissageGames</a></iframe>
+        </div>
+
+        <div class="embed">
+          <iframe title="NES Music v1 by Mute Audio" width="552" height="167" frameborder="0" loading="lazy" src="https://itch.io/embed/4732104"></iframe>
+        </div>
+
+        <div class="embed">
+          <iframe title="Game Boy Music: Vol. -7 by Mute Audio" width="552" height="167" frameborder="0" loading="lazy" src="https://itch.io/embed/4621064"><a href="https://mute-audio.itch.io/volume-7">Game Boy Music: Vol. -7 by Mute Audio</a></iframe>
+        </div>
+
+        <div class="embed">
+          <iframe title="Game Boy Music: Vol. -4 by Mute Audio" width="552" height="167" frameborder="0" loading="lazy" src="https://itch.io/embed/4320995"><a href="https://mute-audio.itch.io/free-gameboy-uge-files-volume-4">Game Boy Music: Vol. -4 by Mute Audio</a></iframe>
+        </div>
+
+        <!-- To add another release, copy the whole <div class="embed"> block above,
+             paste it here, and swap in the new itch.io embed code and a new title. -->
+
+      </div>
+      <button class="arrow arrow-next" type="button" aria-label="Next releases">
+        <svg viewBox="0 0 16 40" width="16" height="40" aria-hidden="true" focusable="false"><polyline points="5,4 13,20 5,36" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      </div>
+      <p class="swipe-hint" aria-hidden="true">Swipe &rarr;</p>
+      <p class="more">
+        <a href="https://mute-audio.itch.io/">Browse more on itch.io &rarr;</a>
+        <a href="https://soundcloud.com/mute-audio">Listen on SoundCloud &rarr;</a>
+      </p>
+    </section>
+
+    <section id="gameboy">
+      <h2>Game Boy Music</h2>
+      <div class="players">
+        <div class="track">
+          <div class="player">
+            <iframe title="01_Lively by Mute Audio on SoundCloud" width="100%" height="166" scrolling="no" frameborder="no" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2329926965&amp;color=%23f5be2f&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=false"></iframe>
+          </div>
+          <p class="credit"><a href="https://soundcloud.com/mute-audio" title="Mute Audio" target="_blank" rel="noopener">Mute Audio</a> &middot; <a href="https://soundcloud.com/mute-audio/01_lively-1" title="01_Lively" target="_blank" rel="noopener">01_Lively</a></p>
+        </div>
+
+        <div class="track">
+          <div class="player">
+            <iframe title="Closing by Mute Audio on SoundCloud" width="100%" height="166" scrolling="no" frameborder="no" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2305392398&amp;color=%23f5be2f&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=false"></iframe>
+          </div>
+          <p class="credit"><a href="https://soundcloud.com/mute-audio" title="Mute Audio" target="_blank" rel="noopener">Mute Audio</a> &middot; <a href="https://soundcloud.com/mute-audio/closing-1" title="Closing" target="_blank" rel="noopener">Closing</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nes">
+      <h2>NES Music</h2>
+      <div class="players">
+        <div class="track">
+          <div class="player">
+            <iframe title="Candy Making by Mute Audio on SoundCloud" width="100%" height="166" scrolling="no" frameborder="no" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2350862294&amp;color=%23f5be2f&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=false"></iframe>
+          </div>
+          <p class="credit"><a href="https://soundcloud.com/mute-audio" title="Mute Audio" target="_blank" rel="noopener">Mute Audio</a> &middot; <a href="https://soundcloud.com/mute-audio/candy-making-10" title="Candy Making" target="_blank" rel="noopener">Candy Making</a></p>
+        </div>
+
+        <div class="track">
+          <div class="player">
+            <iframe title="The Date Hallway by Mute Audio on SoundCloud" width="100%" height="166" scrolling="no" frameborder="no" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2372871539&amp;color=%23f5be2f&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=false"></iframe>
+          </div>
+          <p class="credit"><a href="https://soundcloud.com/mute-audio" title="Mute Audio" target="_blank" rel="noopener">Mute Audio</a> &middot; <a href="https://soundcloud.com/mute-audio/the-date-hallway-8" title="The Date Hallway" target="_blank" rel="noopener">The Date Hallway</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="watch">
+      <h2>Watch</h2>
+      <div class="video">
+        <iframe title="Video by Mute Audio" src="https://www.youtube-nocookie.com/embed/b1W8JrVznJU" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What I Make</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Original Scores</h3>
+          <p>Full soundtracks built around your game’s tone, from menu theme to final boss.</p>
+        </article>
+        <article class="card">
+          <h3>Music Packs</h3>
+          <p>Ready-made and free to use music.</p>
+        </article>
+        <article class="card">
+          <h3>Sound Design and SFX</h3>
+          <p>Sound effects made for your game.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let’s work together</h2>
+      <p>Tell me about your game, your timeline, and the kind of sound you’re after.</p>
+      <a class="button" href="mailto:contact@muteaudio.pro">contact@muteaudio.pro</a>
+    </section>
   </main>
-  <div class="tape" aria-hidden="true"></div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Mute Audio</p>
+    <p><a href="https://mute-audio.itch.io/">itch.io</a> &middot; <a href="https://soundcloud.com/mute-audio">SoundCloud</a></p>
+  </footer>
+  <script>
+    (function () {
+      var track = document.querySelector('.embed-grid');
+      var prev = document.querySelector('.arrow-prev');
+      var next = document.querySelector('.arrow-next');
+      var hint = document.querySelector('.swipe-hint');
+      if (!track || !prev || !next) return;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      function update() {
+        var max = track.scrollWidth - track.clientWidth;
+        prev.disabled = track.scrollLeft <= 1;
+        next.disabled = track.scrollLeft >= max - 1;
+        if (hint && track.scrollLeft > 8) hint.classList.add('is-hidden');
+      }
+
+      function go(dir) {
+        var item = track.querySelector('.embed');
+        var gap = parseFloat(getComputedStyle(track).columnGap) || 20;
+        var step = item ? item.offsetWidth + gap : track.clientWidth;
+        track.scrollBy({ left: dir * step, behavior: reduce.matches ? 'auto' : 'smooth' });
+      }
+
+      prev.addEventListener('click', function () { go(-1); });
+      next.addEventListener('click', function () { go(1); });
+      track.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
+  </script>
 </body>
 </html>
